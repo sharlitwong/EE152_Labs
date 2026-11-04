@@ -23,7 +23,7 @@ void task_sawtooth (void * pvParameters) {
     }
 }
 
-#define BLINK_GREEN_DELAY ( 500 / portTICK_PERIOD_MS )
+#define BLINK_GREEN_DELAY ( 250 / portTICK_PERIOD_MS )
 void task_blink_green (void *pvParameters) { //A4
     // ... write me...
     volatile unsigned int green = 0;
