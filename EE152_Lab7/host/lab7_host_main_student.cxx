@@ -269,6 +269,7 @@ static int lock_count = 0;
 int main() {
     // Which file are we using?
     string folder = "../src";
+    //string folder = "C:/Users/czw11/Tufts/Junior Year/EE152 Real-Time Embedded Systems/EE152_Labs/EE152_Lab7/src";
     string file = "ecg_joel_lead1_2sec_HR61.c_data";
     analogRead_start(folder + "/" + file, 0);	// Channel 0 or 1.
 

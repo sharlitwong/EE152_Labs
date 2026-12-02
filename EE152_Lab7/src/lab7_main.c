@@ -295,7 +295,7 @@ void task_main_loop (void *pvParameters) {
         }	
 
         scope (A3, sample);
-        scope (A4, notch60);
+        scope (A4, lp35);
 
         // Build a GPIO output trigger that fires on the R falling edge, and
         // lasts for 10 ticks (20ms). It's just for debugging.
